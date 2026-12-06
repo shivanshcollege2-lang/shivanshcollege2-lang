@@ -3,14 +3,13 @@
 <!-- ===================================================== -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=750&height=55&lines=Welcome+to+My+Software+Engineering+Platform;CODE+%E2%80%A2+ANALYZE+%E2%80%A2+INNOVATE;BUILDING+IDEAS+INTO+REALITY" alt="Welcome to My Software Engineering Platform" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=750&height=55&lines=Welcome+to+My+Software+Engineering+Portfolio;BUILDING+RELIABLE+SOFTWARE+SOLUTIONS;BACKEND+%E2%80%A2+FULL-STACK+%E2%80%A2+PROBLEM+SOLVING" alt="Welcome to My Software Engineering Portfolio" />
 </p>
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=800&color=00D9A6&center=true&vCenter=true&width=700&height=45&lines=Backend+Engineering+Enthusiast" alt="Professional titles" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=800&color=00D9A6&center=true&vCenter=true&width=700&height=45&lines=Computer+Science+Undergraduate;Aspiring+Software+Engineer;Backend+%26+Full-Stack+Development" alt="Professional titles" />
 </p>
-
 <!-- ===================================================== -->
 <!--                     SOCIAL LINKS                      -->
 <!-- ===================================================== -->
