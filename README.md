@@ -14,17 +14,13 @@
 
 ## 👨‍💻 About Me
 
-I'm a final-year B.Tech Computer Science and Engineering student passionate about software development, backend engineering, problem-solving, and data analytics.
-
-I enjoy building practical applications, exploring how software systems work behind the scenes, and turning ideas into useful solutions. I'm continuously improving my coding skills and learning through hands-on projects.
-
-- 🔭 **Currently working on:** SignalGuard — an application reliability and incident detection platform.
-- 📊 **Exploring Data Analytics:** Learning Excel, Power BI, Python, and MySQL for data analysis, data cleaning, and visualization.
-- 🌱 **Currently learning:** Advanced Data Structures & Algorithms, backend engineering, system design, and data analytics.
-- 👯 **Looking to collaborate on:** Full-stack applications, backend systems, data analytics projects, and open-source software.
-- 💬 **Ask me about:** C++, JavaScript, React.js, Node.js, Express.js, REST APIs, and MySQL.
-- 🎯 **My goal:** Become a strong Software Development Engineer by building reliable applications and continuously improving my engineering skills.
-- ⚡ **Fun fact:** I enjoy both building software and discovering meaningful insights hidden in data.
+- 🔭 **Currently working on:** SignalGuard — an application reliability and incident monitoring platform focused on identifying service issues and monitoring application health.
+- ⚙️ **Technical Interests:** Backend engineering, full-stack application development, REST API design, authentication, and database management.
+- 🌱 **Currently strengthening:** Data Structures & Algorithms, Object-Oriented Programming, Operating Systems, DBMS, and system design fundamentals.
+- 📊 **Exploring Data Analytics:** Working with Python, Pandas, NumPy, Excel, and Power BI to develop practical data analysis and visualization skills.
+- 👯 **Open to Collaboration:** Interested in contributing to meaningful software projects, backend systems, full-stack applications, and developer tools.
+- 💬 **Technical Stack:** C++, JavaScript, Python, React.js, Node.js, Express.js, REST APIs, MySQL, and MongoDB.
+- 🎯 **Career Focus:** Aspiring Software Engineer focused on building reliable applications, writing maintainable code, and solving practical engineering problems.
 
 ---
 
