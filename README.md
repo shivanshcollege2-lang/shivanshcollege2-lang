@@ -44,18 +44,6 @@ I enjoy building practical applications, exploring how software systems work beh
 
 ## 🚀 Featured Projects
 
-### 🔍 SignalGuard — Application Reliability & Incident Detection Platform
-
-**Status:** In Progress
-
-A monitoring platform designed to analyze API latency, error rates, traffic patterns, and application logs to identify abnormal service behavior and support incident investigation.
-
-**Key areas:** Telemetry monitoring, anomaly detection, risk scoring, and service-health dashboards.
-
-**Tech Stack:** React.js · Node.js · Express.js · Python · FastAPI · PostgreSQL
-
----
-
 ### 🧾 InvoiceEye — Smart Invoice Verification System
 
 An invoice-processing project designed to extract structured information from invoices and validate it against vendor records and purchase orders.
