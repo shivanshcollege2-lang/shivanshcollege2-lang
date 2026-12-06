@@ -24,29 +24,30 @@
 
 ---
 
+
 ## 🚀 Featured Projects
 
-### 🧾 InvoiceEye — Smart Invoice Verification System
+### [🧾 InvoiceEye — Smart Invoice Verification System](https://github.com/shivanshcollege2-lang/InvoiceEye)
 
 An invoice-processing project designed to extract structured information from invoices and validate it against vendor records and purchase orders.
 
 **Key areas:** OCR-based extraction, field normalization, quantity and pricing checks, duplicate detection, discrepancy explanations, and verification history.
 
-**Tech Stack:** React.js · Node.js · Express.js · MySQL · Python · OCR · JWT
+**Tech Stack:** React.js · Node.js · Express.js · Python · OCR · JWT · SQLite/MySQL
 
 ---
 
-### ✍️ BlogSphere — Full-Stack Blogging Platform
+### [✍️ BlogSphere — Full-Stack Blogging Platform](https://github.com/shivanshcollege2-lang/BlogSphere)
 
 A full-stack blogging platform designed to connect readers and writers through an editorial-style experience, enabling users to discover, search, publish, and manage articles with secure authentication and personalized author dashboards.
 
-Key areas: User authentication, blog publishing and management, category-based filtering, topic search, author profiles, CRUD operations, secure session management, and responsive UI.
+**Key areas:** User authentication, blog publishing and management, category-based filtering, topic search, author profiles, CRUD operations, secure session management, and responsive UI.
 
-Tech Stack: React.js · Node.js · Express.js · MongoDB · Mongoose · JWT · Vite · Zod · bcryptjs
+**Tech Stack:** React.js · Node.js · Express.js · MongoDB · Mongoose · JWT · Vite · Zod · bcryptjs
 
 ---
 
-### ⚡ ChargeFlow — EV Charging Platform
+### [⚡ ChargeFlow — EV Charging Platform](https://github.com/shivanshcollege2-lang/ChargeFlow)
 
 A full-stack EV charging application supporting station discovery, charger selection, time-slot booking, and charging-session workflows.
 
@@ -56,7 +57,7 @@ A full-stack EV charging application supporting station discovery, charger selec
 
 ---
 
-### 🔐 AccessFlow — Campus Access Management Platform
+### [🔐 AccessFlow — Campus Access Management Platform](https://github.com/shivanshcollege2-lang/AccessFlow)
 
 A role-based campus access-management application supporting pass requests, administrative approvals, and security verification workflows.
 
@@ -66,13 +67,14 @@ A role-based campus access-management application supporting pass requests, admi
 
 ---
 
-### 📊 DataPilot — CSV Analytics Dashboard
+### [📊 DataPilot — CSV Analytics Dashboard](https://github.com/shivanshcollege2-lang/DataPilot)
 
 A data analytics application focused on importing, processing, exploring, and visualizing structured CSV data.
 
 **Key areas:** Data ingestion, preprocessing, exploratory data analysis, interactive visualizations, and analytical reporting.
 
-**Tech Stack:** Python · Data Analysis · Data Preprocessing · Data Visualization
+**Tech Stack:** Python · Pandas · NumPy · Matplotlib · Data Analytics
+
 
 ---
 
