@@ -74,7 +74,7 @@ A full-stack EV charging application supporting station discovery, charger selec
 
 ---
 
-### 🔐 CampusFlow — Campus Access Management Platform
+### 🔐 AccessFlow — Campus Access Management Platform
 
 A role-based campus access-management application supporting pass requests, administrative approvals, and security verification workflows.
 
@@ -84,7 +84,7 @@ A role-based campus access-management application supporting pass requests, admi
 
 ---
 
-### 📊 DataPilot — CSV Analytics Application
+### 📊 DataPilot — CSV Analytics Dashboard
 
 A data analytics application focused on importing, processing, exploring, and visualizing structured CSV data.
 
