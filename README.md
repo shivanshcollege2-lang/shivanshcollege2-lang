@@ -131,18 +131,25 @@ Currently developing practical skills in spreadsheet analysis, SQL queries, data
 ---
 ---
 
-## 🧩 LeetCode Journey
+
+<!-- ===================================================== -->
+<!--                  LEETCODE PROFILE                     -->
+<!-- ===================================================== -->
+
+## 🧩 Data Structures & Algorithms
 
 <p align="center">
-  <a href="https://leetcode.com/u/xL9QwAR0eX/">
-    <img
-      src="https://img.shields.io/badge/LeetCode-131%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
-      alt="257 LeetCode problems solved"
-    />
-  </a>
+  <strong>Consistent problem-solving practice through LeetCode</strong>
+</p>
+
+<p align="center">
   <img
-    src="https://img.shields.io/badge/LeetCode-50%20Days%20Badge-00B8A9?style=for-the-badge&logo=leetcode&logoColor=white"
-    alt="LeetCode 50 Days Badge"
+    src="https://img.shields.io/badge/LeetCode-50%20%26%20100%20Days%20Badges-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
+    alt="LeetCode 50 and 100 Days Badges"
+  />
+  <img
+    src="https://img.shields.io/badge/Monthly%20Challenges-Oct%20%26%20Nov%202026-00B8A9?style=for-the-badge"
+    alt="October and November 2026 Monthly Challenge Badges"
   />
 </p>
 
@@ -150,7 +157,7 @@ Currently developing practical skills in spreadsheet analysis, SQL queries, data
   <a href="https://leetcode.com/u/xL9QwAR0eX/">
     <img
       src="https://leetcard.jacoblin.cool/xL9QwAR0eX?theme=dark&font=Fira_Code"
-      alt="LeetCode Statistics — Problems Solved and Ranking"
+      alt="LeetCode Profile Statistics"
     />
   </a>
 </p>
@@ -159,19 +166,18 @@ Currently developing practical skills in spreadsheet analysis, SQL queries, data
   <a href="https://leetcode.com/u/xL9QwAR0eX/">
     <img
       src="https://leetcard.jacoblin.cool/xL9QwAR0eX?theme=dark&ext=heatmap"
-      alt="LeetCode Submission Activity Heatmap"
+      alt="LeetCode Contribution Activity"
     />
   </a>
 </p>
 
 <p align="center">
   <a href="https://leetcode.com/u/xL9QwAR0eX/">
-    <img
-      src="https://img.shields.io/badge/Visit_My_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
-      alt="Visit LeetCode Profile"
-    />
+    <strong>View LeetCode Profile →</strong>
   </a>
 </p>
+
+
 ## 📈 GitHub Statistics
 
 <p align="center">
