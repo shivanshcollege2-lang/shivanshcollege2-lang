@@ -1,15 +1,17 @@
+
 <!-- ===================================================== -->
 <!--                 WELCOME ANIMATION                     -->
 <!-- ===================================================== -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=750&height=55&lines=Welcome+to+My+Portfolio;BUILDING+PRACTICAL+SOFTWARE+SOLUTIONS;CODE+%E2%80%A2+ANALYZE+%E2%80%A2+INNOVATE" alt="Welcome to My Portfolio" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=750&height=55&lines=Shivansh+Mittal+%7C+Engineering+Portfolio;BUILDING+RELIABLE+SOFTWARE+APPLICATIONS;SOLVING+REAL-WORLD+ENGINEERING+PROBLEMS" alt="Shivansh Mittal Engineering Portfolio" />
 </p>
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=800&color=00D9A6&center=true&vCenter=true&width=700&height=45&lines=Computer+Science+Undergraduate;Backend+%26+Full-Stack+Development;Problem+Solving+%26+Data+Analytics" alt="Professional titles" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=800&color=00D9A6&center=true&vCenter=true&width=700&height=45&lines=B.Tech+CSE+%7C+2023%E2%80%932027;Backend+%26+Full-Stack+Development;Problem+Solving+%26+Data+Analytics" alt="Technical Focus" />
 </p>
+
 <!-- ===================================================== -->
 <!--                     SOCIAL LINKS                      -->
 <!-- ===================================================== -->
