@@ -118,7 +118,6 @@ A data analytics application focused on importing, processing, exploring, and vi
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" alt="REST API"/>
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
 </p>
@@ -127,7 +126,6 @@ A data analytics application focused on importing, processing, exploring, and vi
 
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 </p>
 
 ### 📊 Data Analytics — Currently Learning
@@ -146,8 +144,6 @@ Currently developing practical skills in spreadsheet analysis, SQL queries, data
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="NPM"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 </p>
 
@@ -160,7 +156,7 @@ Currently developing practical skills in spreadsheet analysis, SQL queries, data
   <a href="https://leetcode.com/u/xL9QwAR0eX/">
     <img
       src="https://img.shields.io/badge/LeetCode-131%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
-      alt="131 LeetCode problems solved"
+      alt="257 LeetCode problems solved"
     />
   </a>
   <img
