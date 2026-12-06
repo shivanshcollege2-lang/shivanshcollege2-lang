@@ -178,16 +178,37 @@ Currently developing practical skills in spreadsheet analysis, SQL queries, data
 </p>
 
 
-## 📈 GitHub Statistics
+
+<!-- ===================================================== -->
+<!--             GITHUB ACTIVITY & STATISTICS              -->
+<!-- ===================================================== -->
+
+## 📈 GitHub Activity & Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shivanshcollege2-lang&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivanshcollege2-lang&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=shivanshcollege2-lang&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Profile Statistics"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivanshcollege2-lang&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"
+    alt="Most Used Programming Languages"
+  />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=shivanshcollege2-lang&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+  <img
+    src="https://streak-stats.demolab.com?user=shivanshcollege2-lang&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
 </p>
+
+<p align="center">
+  <sub>Consistent development activity, project contributions, and continuous learning.</sub>
+</p>
+
 
 ---
 
