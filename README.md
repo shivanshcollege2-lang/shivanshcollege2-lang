@@ -12,21 +12,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=800&color=00D9A6&center=true&vCenter=true&width=700&height=45&lines=B.Tech+CSE+%7C+2023%E2%80%932027;Backend+%26+Full-Stack+Development;Problem+Solving+%26+Data+Analytics" alt="Technical Focus" />
 </p>
 
-<!-- ===================================================== -->
-<!--                     SOCIAL LINKS                      -->
-<!-- ===================================================== -->
-
-<p align="center">
-  <a href="https://github.com/shivanshcollege2-lang">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/shivansh-mittal-63a7bb285/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
-
----
-
 ## 👨‍💻 About Me
 
 I'm a final-year B.Tech Computer Science and Engineering student passionate about software development, backend engineering, problem-solving, and data analytics.
