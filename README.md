@@ -183,19 +183,28 @@ Currently developing practical skills in spreadsheet analysis, SQL queries, data
 <!--             GITHUB ACTIVITY & STATISTICS              -->
 <!-- ===================================================== -->
 
+
+<!-- ===================================================== -->
+<!--             GITHUB ACTIVITY & STATISTICS              -->
+<!-- ===================================================== -->
+
 ## 📈 GitHub Activity & Statistics
 
 <p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=shivanshcollege2-lang&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true"
-    alt="GitHub Profile Statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivanshcollege2-lang&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"
-    alt="Most Used Programming Languages"
-  />
+  <a href="https://github.com/shivanshcollege2-lang">
+    <img
+      width="49%"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shivanshcollege2-lang&theme=tokyonight"
+      alt="GitHub Profile Statistics"
+    />
+  </a>
+  <a href="https://github.com/shivanshcollege2-lang">
+    <img
+      width="49%"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shivanshcollege2-lang&theme=tokyonight"
+      alt="Most Used Programming Languages"
+    />
+  </a>
 </p>
 
 <p align="center">
