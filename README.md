@@ -4,7 +4,7 @@
 <!-- ===================================================== -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=750&height=55&lines=Shivansh+Mittal+%7C+Engineering+Portfolio;BUILDING+RELIABLE+SOFTWARE+APPLICATIONS;SOLVING+REAL-WORLD+ENGINEERING+PROBLEMS" alt="Shivansh Mittal Engineering Portfolio" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=750&height=55&lines=Shivansh+Mittal+%7C+Software+Developer+Portfolio;TURNING+COMPLEX+WORKFLOWS+INTO+SOFTWARE;BACKEND+SYSTEMS+%E2%80%A2+PRODUCT+LOGIC+%E2%80%A2+DATA+INSIGHTS" alt="Shivansh Mittal Software Developer Portfolio" />
 </p>
 
 
