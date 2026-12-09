@@ -18,12 +18,12 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 **Currently working on:** SignalGuard — an application reliability and incident monitoring platform focused on identifying service issues and monitoring application health.
+- 🔭 **Previously worked on:** SignalGuard — an application reliability and incident monitoring platform focused on identifying service issues and monitoring application health.
 - ⚙️ **Technical Interests:** Backend engineering, full-stack application development, REST API design, authentication, and database management.
 - 🌱 **Currently strengthening:** Data Structures & Algorithms, Object-Oriented Programming, Operating Systems, DBMS, and system design fundamentals.
 - 📊 **Exploring Data Analytics:** Working with Python, Pandas, NumPy, Excel, and Power BI to develop practical data analysis and visualization skills.
 - 👯 **Open to Collaboration:** Interested in contributing to meaningful software projects, backend systems, full-stack applications, and developer tools.
-- 💬 **Technical Stack:** C++, JavaScript, Python, React.js,Node.js, Express.js, FastAPI, REST APIs,MySQL, MongoDB, and SQLite.
+- 💬 **Technical Stack:** C++, JavaScript, Python, React.js, Node.js, Express.js, FastAPI, REST APIs, MySQL, MongoDB, and SQLite.
 - 🎯 **Career Focus:** Aspiring Software Engineer focused on building reliable applications, writing maintainable code, and solving practical engineering problems.
 
 ---
