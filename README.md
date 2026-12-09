@@ -36,7 +36,7 @@ An invoice-processing project designed to extract structured information from in
 
 **Key areas:** OCR-based extraction, field normalization, quantity and pricing checks, duplicate detection, discrepancy explanations, and verification history.
 
-**Tech Stack:** React.js · Node.js · Express.js · Python · OCR · JWT · SQLite/MySQL
+**Tech Stack:** React.js · Vite · Node.js · Express.js · Python · Tesseract OCR · JWT · SQLite (Default) · MySQL (Optional)
 
 ---
 
@@ -56,7 +56,7 @@ A full-stack EV charging application supporting station discovery, charger selec
 
 **Key areas:** REST APIs, authentication, role-based authorization, booking validation, and conflict handling.
 
-**Tech Stack:** React.js · Node.js · Express.js · MySQL · JWT
+**Tech Stack:** HTML5 · CSS3 · JavaScript · Node.js · Express.js · SQLite (better-sqlite3) · JWT · bcryptjs · Helmet
 
 ---
 
@@ -76,7 +76,7 @@ A data analytics application focused on importing, processing, exploring, and vi
 
 **Key areas:** Data ingestion, preprocessing, exploratory data analysis, interactive visualizations, and analytical reporting.
 
-**Tech Stack:** Python · Pandas · NumPy · Matplotlib · Data Analytics
+**Tech Stack:** React 19 · Vite · Chart.js · Python · FastAPI · Pandas · NumPy · Matplotlib · pytest
 
 ---
 
