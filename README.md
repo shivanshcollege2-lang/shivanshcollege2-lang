@@ -23,7 +23,7 @@
 - 🌱 **Currently strengthening:** Data Structures & Algorithms, Object-Oriented Programming, Operating Systems, DBMS, and system design fundamentals.
 - 📊 **Exploring Data Analytics:** Working with Python, Pandas, NumPy, Excel, and Power BI to develop practical data analysis and visualization skills.
 - 👯 **Open to Collaboration:** Interested in contributing to meaningful software projects, backend systems, full-stack applications, and developer tools.
-- 💬 **Technical Stack:** C++, JavaScript, Python, React.js, Node.js, Express.js, REST APIs, MySQL, and MongoDB.
+- 💬 **Technical Stack:** C++, JavaScript, Python, React.js,Node.js, Express.js, FastAPI, REST APIs,MySQL, MongoDB, and SQLite.
 - 🎯 **Career Focus:** Aspiring Software Engineer focused on building reliable applications, writing maintainable code, and solving practical engineering problems.
 
 ---
@@ -52,7 +52,7 @@ A full-stack blogging platform designed to connect readers and writers through a
 
 ### [⚡ ChargeFlow — EV Charging Platform](https://github.com/shivanshcollege2-lang/ChargeFlow)
 
-A full-stack EV charging application supporting station discovery, charger selection, time-slot booking, and charging-session workflows.
+A full-stack EV charging application with station discovery, time-slot booking, and simulated charging-session workflows.
 
 **Key areas:** REST APIs, authentication, role-based authorization, booking validation, and conflict handling.
 
@@ -62,7 +62,7 @@ A full-stack EV charging application supporting station discovery, charger selec
 
 ### [🔐 AccessFlow — Campus Access Management Platform](https://github.com/shivanshcollege2-lang/AccessFlow)
 
-A role-based campus access-management application supporting pass requests, administrative approvals, and security verification workflows.
+A role-based campus access-management application supporting student pass requests, auto-approved QR pass generation, security verification, and gate-attendance workflows.
 
 **Key areas:** Google OAuth, JWT authentication, QR-based pass verification, server-side validation, and role-based access control.
 
