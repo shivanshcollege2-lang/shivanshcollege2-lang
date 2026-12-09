@@ -111,6 +111,8 @@ A data analytics application focused on importing, processing, exploring, and vi
 
 <p>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQLite-4479A1?style=for-the-badge&logo=SQLite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/MongoDB-4479A1?style=for-the-badge&logo=MongoDB&logoColor=white" alt="MongoDB" />
 </p>
 
 ### 📊 Data Analytics — Currently Learning
